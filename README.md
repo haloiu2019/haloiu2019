@@ -10,7 +10,7 @@
 
 此仓库名为 `haloiu2019`，对应的个人站点地址是：
 
-**https://haloiu2019.github.io/**
+**https://haloiu2019.github.io/haloiu2019/**
 
 1. 将本项目文件放在 `haloiu2019/haloiu2019` 仓库根目录的 `main` 分支。
 2. 打开仓库 **Settings → Pages**。
