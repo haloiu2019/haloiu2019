@@ -4,7 +4,7 @@
 
 ## 本地预览
 
-直接用浏览器打开 `index.html` 即可。页面没有外部图片或运行时依赖；CSS 字体使用在线 Google Fonts，无法访问时会自动使用本机后备字体。
+直接用浏览器打开 `index.html` 即可。页面没有外部资源或运行时依赖，使用系统字体显示。
 
 ## 发布到 GitHub Pages
 
@@ -12,7 +12,7 @@
 
 **https://haloiu2019.github.io/**
 
-1. 将本目录下的全部文件提交并推送到 `haloiu2019/haloiu2019` 仓库的 `main` 分支。
+1. 将本项目文件放在 `haloiu2019/haloiu2019` 仓库根目录的 `main` 分支。
 2. 打开仓库 **Settings → Pages**。
 3. 在 **Build and deployment** 中选择 **Deploy from a branch**。
 4. 将分支设置为 `main`，目录选择 `/(root)`，点击 **Save**。
