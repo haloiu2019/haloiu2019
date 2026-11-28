@@ -20,6 +20,10 @@
 
 页面使用相对路径加载 CSS、JavaScript 和图标，不需要购买域名或配置自定义域名。GitHub Pages 首次发布可能需要几分钟。
 
+## 在线 Linux 命令练习
+
+主页中的命令练习区域通过相对路径嵌入 `haloiu2019/linux-command-typing` 仓库的 GitHub Pages。该练习仓库也需要在 **Settings → Pages** 中从 `main` 分支根目录发布。练习只检查输入内容，不会执行命令；课程进度保存在访问者当前浏览器中。
+
 ## 文件结构
 
 ```text
